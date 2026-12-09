@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\kpi_2semestr\\oopLab6\\Object2\\Object2.csproj": {}
+    "D:\\Platon\\KPI_platon_2semestr\\oopLab6\\Object2\\Object2.csproj": {}
   },
   "projects": {
-    "D:\\kpi_2semestr\\oopLab6\\Object2\\Object2.csproj": {
+    "D:\\Platon\\KPI_platon_2semestr\\oopLab6\\Object2\\Object2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\kpi_2semestr\\oopLab6\\Object2\\Object2.csproj",
+        "projectUniqueName": "D:\\Platon\\KPI_platon_2semestr\\oopLab6\\Object2\\Object2.csproj",
         "projectName": "Object2",
-        "projectPath": "D:\\kpi_2semestr\\oopLab6\\Object2\\Object2.csproj",
+        "projectPath": "D:\\Platon\\KPI_platon_2semestr\\oopLab6\\Object2\\Object2.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "D:\\kpi_2semestr\\oopLab6\\Object2\\obj\\",
+        "outputPath": "D:\\Platon\\KPI_platon_2semestr\\oopLab6\\Object2\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0-windows": {
@@ -70,7 +71,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

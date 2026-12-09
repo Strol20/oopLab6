@@ -1,22 +1,12 @@
-using System;
-using System.Drawing;
 using System.Numerics;
-using System.Threading;
-using System.Windows.Forms;
 
-class Form1 : Form
+namespace Object3;
+
+partial class Form1 : Form
 {
-    readonly Label lbl = new()
-    {
-        Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleCenter,
-        Font = new Font("Segoe UI", 12), Text = "Очікування даних…"
-    };
-
     public Form1()
     {
-        Text = "Object3";   // за цією назвою Lab6 знаходить вікно
-        Width = 600; Height = 500;
-        Controls.Add(lbl);
+        InitializeComponent();
     }
 
     protected override void WndProc(ref Message m)
@@ -52,11 +42,11 @@ class Form1 : Form
             }
 
             BigInteger det = Determinant(a, n);
-            lbl.Text = $"Розмір матриці: {n}×{n}\n\nДетермінант = {det}";
+            lblResult.Text = $"Розмір матриці: {n}×{n}\n\nДетермінант = {det}";
         }
         catch
         {
-            lbl.Text = "Не вдалося прочитати матрицю з Clipboard.";
+            lblResult.Text = "Не вдалося прочитати матрицю з Clipboard.";
         }
 
         Native.PostMessage(lab6, Native.MsgObj3Done, Handle, IntPtr.Zero);

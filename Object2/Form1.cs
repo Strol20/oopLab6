@@ -1,26 +1,13 @@
-using System;
-using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Text;
-using System.Windows.Forms;
 
-class Form1 : Form
+namespace Object2;
+
+partial class Form1 : Form
 {
-    readonly TextBox txt = new()
-    {
-        Multiline = true,
-        ReadOnly = true,
-        Dock = DockStyle.Fill,
-        ScrollBars = ScrollBars.Both,
-        WordWrap = false,
-        Font = new Font("Consolas", 10)
-    };
-
     public Form1()
     {
-        Text = "Object2";   // за цією назвою Lab6 знаходить вікно
-        Width = 600; Height = 500;
-        Controls.Add(txt);
+        InitializeComponent();
     }
 
     protected override void WndProc(ref Message m)
@@ -65,7 +52,7 @@ class Form1 : Form
             view.AppendLine();
             clip.Append('\n');
         }
-        txt.Text = view.ToString();
+        txtMatrix.Text = view.ToString();
 
         // Запис у Clipboard (copy=true — дані лишаються після виходу)
         Clipboard.SetDataObject(clip.ToString(), true, 10, 100);

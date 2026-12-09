@@ -1,5 +1,8 @@
 <Solution>
-  <Project Path="Lab6/Lab6.csproj" />
+  <Project Path="Lab6/Lab6.csproj">
+    <BuildDependency Project="Object2/Object2.csproj" />
+    <BuildDependency Project="Object3/Object3.csproj" />
+  </Project>
   <Project Path="Object2/Object2.csproj" />
   <Project Path="Object3/Object3.csproj" />
 </Solution>
