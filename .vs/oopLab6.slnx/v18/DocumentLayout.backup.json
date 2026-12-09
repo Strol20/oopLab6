@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "D:\\kpi_2semestr\\oopLab6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0BF35D0A-4518-4D48-81A5-6BD5527833A1}|Object3\\Object3.csproj|d:\\kpi_2semestr\\ooplab6\\object3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{0BF35D0A-4518-4D48-81A5-6BD5527833A1}|Object3\\Object3.csproj|solutionrelative:object3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|d:\\kpi_2semestr\\ooplab6\\lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|solutionrelative:lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{29837D9F-32A1-4E7D-B2A3-53DECBE870F3}|Object2\\Object2.csproj|d:\\kpi_2semestr\\ooplab6\\object2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{29837D9F-32A1-4E7D-B2A3-53DECBE870F3}|Object2\\Object2.csproj|solutionrelative:object2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|d:\\kpi_2semestr\\ooplab6\\lab6\\native.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|solutionrelative:lab6\\native.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6402C88C-75D0-4373-BEFA-AFD10B656345}|Lab6\\Lab6.csproj|d:\\kpi_2semestr\\ooplab6\\lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6402C88C-75D0-4373-BEFA-AFD10B656345}|Lab6\\Lab6.csproj|solutionrelative:lab6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{CA3FC00F-EA0C-42E3-B62C-5661B003B0FF}|Object2\\Object2.csproj|d:\\kpi_2semestr\\ooplab6\\object2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA3FC00F-EA0C-42E3-B62C-5661B003B0FF}|Object2\\Object2.csproj|solutionrelative:object2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7543B7A-CCA3-B032-04E0-77EDAD3B4FCC}|Object3\\Object3.csproj|d:\\kpi_2semestr\\ooplab6\\object3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7543B7A-CCA3-B032-04E0-77EDAD3B4FCC}|Object3\\Object3.csproj|solutionrelative:object3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|d:\\kpi_2semestr\\ooplab6\\lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|solutionrelative:lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|d:\\kpi_2semestr\\ooplab6\\lab6\\inputdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E7F149-89F5-1A50-E096-6ACD96301068}|Lab6\\Lab6.csproj|solutionrelative:lab6\\inputdialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA3FC00F-EA0C-42E3-B62C-5661B003B0FF}|Object2\\Object2.csproj|d:\\kpi_2semestr\\ooplab6\\object2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA3FC00F-EA0C-42E3-B62C-5661B003B0FF}|Object2\\Object2.csproj|solutionrelative:object2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +38,104 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Object3\\Form1.cs",
-              "RelativeDocumentMoniker": "Object3\\Form1.cs",
-              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Object3\\Form1.cs [Design]",
-              "RelativeToolTip": "Object3\\Form1.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "Native.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Native.cs",
+              "RelativeDocumentMoniker": "Lab6\\Native.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Native.cs",
+              "RelativeToolTip": "Lab6\\Native.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T14:46:24.904Z",
-              "EditorCaption": " [Design]",
+              "WhenOpened": "2026-12-09T15:25:30.399Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Object2\\Form1.cs",
-              "RelativeDocumentMoniker": "Object2\\Form1.cs",
-              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Object2\\Form1.cs [Design]",
-              "RelativeToolTip": "Object2\\Form1.cs [Design]",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Object3\\Form1.cs",
+              "RelativeDocumentMoniker": "Object3\\Form1.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Object3\\Form1.cs",
+              "RelativeToolTip": "Object3\\Form1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T14:45:51.664Z",
-              "EditorCaption": " [Design]",
+              "WhenOpened": "2026-12-09T15:22:51.701Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Form1.cs [Design]",
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Object2\\Form1.cs",
+              "RelativeDocumentMoniker": "Object2\\Form1.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Object2\\Form1.cs*",
+              "RelativeToolTip": "Object2\\Form1.cs*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T15:22:02.268Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
               "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Form1.cs",
               "RelativeDocumentMoniker": "Lab6\\Form1.cs",
-              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Form1.cs [Design]",
-              "RelativeToolTip": "Lab6\\Form1.cs [Design]",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Form1.cs",
+              "RelativeToolTip": "Lab6\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T14:45:07.989Z",
-              "EditorCaption": " [Design]",
+              "WhenOpened": "2026-12-09T15:20:08.355Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InputDialog.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Lab6\\InputDialog.cs",
+              "RelativeDocumentMoniker": "Lab6\\InputDialog.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Lab6\\InputDialog.cs",
+              "RelativeToolTip": "Lab6\\InputDialog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T15:19:11.11Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Object2\\Program.cs",
+              "RelativeDocumentMoniker": "Object2\\Program.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Object2\\Program.cs",
+              "RelativeToolTip": "Object2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T15:10:57.326Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Program.cs",
+              "RelativeDocumentMoniker": "Lab6\\Program.cs",
+              "ToolTip": "D:\\kpi_2semestr\\oopLab6\\Lab6\\Program.cs",
+              "RelativeToolTip": "Lab6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:50:48.86Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

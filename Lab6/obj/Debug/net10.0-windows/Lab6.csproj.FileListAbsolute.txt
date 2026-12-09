@@ -1,0 +1,7 @@
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Form1.resources
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.csproj.GenerateResource.cache
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.GeneratedMSBuildEditorConfig.editorconfig
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.AssemblyInfoInputs.cache
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.AssemblyInfo.cs
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.csproj.CoreCompileInputs.cache
+D:\kpi_2semestr\oopLab6\Lab6\obj\Debug\net10.0-windows\Lab6.sourcelink.json
